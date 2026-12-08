@@ -1,0 +1,4 @@
+# Generated at startup; contains the local access token
+eklenti/jeton.js
+__pycache__/
+*.pyc

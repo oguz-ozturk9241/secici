@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Seçici",
+  "version": "0.1.0",
+  "description": "Açık Google Alışveriş veya Hepsiburada listesindeki ürünleri, tıkladığında yerel Seçici paneline aktarır.",
+  "action": { "default_title": "Bu sayfayı Seçici ile analiz et" },
+  "background": { "service_worker": "arka.js" },
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["http://127.0.0.1:8770/*"]
+}
